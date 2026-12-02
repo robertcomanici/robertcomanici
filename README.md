@@ -2,8 +2,7 @@
     <img width="100%" src="https://user-images.githubusercontent.com/22316266/219823934-f0ecc009-d179-4ebd-b546-227740cbafa8.png"/>
   </a>
   
-# Hi,👋
-### I,m Robert.
+# Hi, I'm Robert👋
 
 👨‍💻 [Portfolio](https://robertcomanici.webflow.io/)
 
