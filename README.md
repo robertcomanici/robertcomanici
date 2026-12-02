@@ -2,14 +2,12 @@
     <img width="100%" src="https://user-images.githubusercontent.com/22316266/219823934-f0ecc009-d179-4ebd-b546-227740cbafa8.png"/>
   </a>
   
-# I'm Robert Comanici 👋
-### A designer with boundless enthusiasm, passion for learning, and commitment to impact.
+# Hi,👋
+### I,m Robert.
 
 👨‍💻 [Portfolio](https://robertcomanici.webflow.io/)
 
 📫 **comanicirobert@gmail.com**
-
-📄 [Resume](https://drive.google.com/file/d/1L8Iq0oHH067ORqhddnaRnhztj-JcTtg_/view?usp=drive_link)
 
 ## Programming skills & tools
 
